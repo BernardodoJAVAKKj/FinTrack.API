@@ -1,3 +1,32 @@
+FinTrack API
+
+API REST desenvolvida em ASP.NET Core para gerenciamento de transações financeiras.
+
+Funcionalidades
+Criar transações
+Listar transações
+Buscar transação por ID
+Deletar transações
+Separação entre receitas e despesas
+Integração com SQLite
+Swagger para documentação e testes
+Tecnologias utilizadas
+ASP.NET Core 8
+Entity Framework Core
+SQLite
+Swagger / Swashbuckle
+C#
+Estrutura do projeto
+FinTrack.API
+│
+├── Controllers
+├── Data
+├── DTOs
+├── Entities
+├── Enums
+├── Services
+├── Migrations
+└── Program.cs
 Endpoints
 Criar transação
 Expense
